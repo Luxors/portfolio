@@ -103,4 +103,8 @@ export const list = [
     key: "windows",
     name: "windows",
   },
+  {
+    key: "burger-quiz",
+    name: "burger quiz",
+  },
 ];
