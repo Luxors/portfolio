@@ -52,10 +52,6 @@ export const list = [
     name: "metalife",
   },
   {
-    key: "fooseshoes",
-    name: "fooseshoes",
-  },
-  {
     key: "industrial",
     name: "industrial",
   },
